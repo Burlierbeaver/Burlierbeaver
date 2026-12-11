@@ -4,7 +4,7 @@
 
 I test published mathematical claims and disprove the ones that don't hold. Most of my work is in graph theory and combinatorics: I write computer searches that check the claims in recent papers, then write up counterexamples and corrections with verification code anyone can rerun.
 
-[LinkedIn](https://www.linkedin.com/in/jack-laclair-858129323) · [jack-laclair@ou.edu](mailto:jack-laclair@ou.edu) · Norman, OK
+[LinkedIn](https://www.linkedin.com/in/jacklaclair) · [jack.laclair09@gmail.com](mailto:jack.laclair09@gmail.com) · Norman, OK
 
 ---
 
