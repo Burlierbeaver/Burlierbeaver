@@ -1,6 +1,6 @@
 # Jack LaClair
 
-**BBA in Energy Management, Minor in Finance** · University of Oklahoma, Michael F. Price College of Business · Expected May 2029
+**BBA in Finance, Minor in Energy Management** · University of Oklahoma, Michael F. Price College of Business · Expected May 2029
 
 I test published mathematical claims and disprove the ones that don't hold. Most of my work is in graph theory and combinatorics: I write computer searches that check the claims in recent papers, then write up counterexamples and corrections with verification code anyone can rerun.
 
